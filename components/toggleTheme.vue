@@ -2,7 +2,7 @@
     <div class="fixed -top-2.5 right-23 lg:right-39 lg:top-5 duration-300 z-50">
 
 
-           <div @click="toggleThemeButton" class="rounded-full shadow-md shadow-primary/40 cursor-pointer overflow-hidden flex justify-between items-center relative w-50 lg:scale-75 scale-60 lg:hover:scale-90 duration-300 h-20 bg-[#292828]">
+           <div @click="toggleThemeButton" class="rounded-full border-3 border-primary/30 shadow-md shadow-primary/40 cursor-pointer overflow-hidden flex justify-between items-center relative w-50 lg:scale-75 scale-60 lg:hover:scale-90 duration-300 h-20 bg-[#292828]">
     
     
                 <div :class="toggleThemeButtonStatus === false ? 'w-2/3' : 'w-full'" class="absolute w-1/2 h-full rounded-full z-50 border-black/15 duration-200 bg-linear-to-b from-[#3e3e3e] from-20% to-[#151515] overflow-hidden">
