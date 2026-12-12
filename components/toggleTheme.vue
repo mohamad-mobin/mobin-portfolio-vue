@@ -1,59 +1,61 @@
 <template>
-    <div class="fixed top-0 right-27 scale-80 lg:scale-100 lg:right-45 lg:top-7 z-50">
+    <div class="fixed -top-2.5 right-23 lg:right-39 lg:top-5 duration-300 z-50">
 
-        <PopoverRoot>
-         <PopoverTrigger class="bg-linear-to-r lg:hover:scale-120 from-gray-700 to-gray-800 flex duration-300 gap-4 px-5 py-4 shadow-md shadow-white/20 rounded-full border-primary/30 hover:border-primary border-2 cursor-pointer">
-     
+
+           <div @click="toggleThemeButton" class="rounded-full shadow-md shadow-primary/40 cursor-pointer overflow-hidden flex justify-between items-center relative w-50 lg:scale-75 scale-60 lg:hover:scale-90 duration-300 h-20 bg-[#292828]">
+    
+    
+                <div :class="toggleThemeButtonStatus === false ? 'w-2/3' : 'w-full'" class="absolute w-1/2 h-full rounded-full z-50 border-black/15 duration-200 bg-linear-to-b from-[#3e3e3e] from-20% to-[#151515] overflow-hidden">
+    
+                    <div class="w-12 h-12 border-2 bg-[#3e3e3e] absolute right-4 rounded-full top-4 border-white/10"
+                    
             
-             <div>
-                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-palette preview-icon"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"/><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/></svg>
-             </div>
-              <div>
-     
-                 Theme
-             </div>
-        
-         </PopoverTrigger>
-     
-         <PopoverPortal>
-     
-             <PopoverContent :side-offset="5" class="w-45 h-20 rounded-2xl bg-gray-800 shadow-md shadow-white/30 z-9999">
-     
-     
-                     <div class="w-full absolute px-2 h-full flex justify-center items-center">
-     
-                         <div class="flex flex-wrap w-fit justify-center items-center gap-4 h-full">
+                    </div>
+
+
+                </div>
+                <div class="w-1/2 bg-primary h-[75%] mr-3 right-0 absolute rounded-r-full">
+                        <div class="w-20 h-21 -top-3 right-11 bg-[#292828] rounded-full absolute bottom-10">
          
-                             <div v-for="(color,index) in colors" @click="changeTheme(color.color)"
-     
-                                     :class="selectedColor === color.color 
-                                     ? 'border-gray-700 border-3 outline-4 duration-300' 
-                                     : 'border-transparent'" 
-                                     :style="{ 
-                                         backgroundColor:color.color,
-                                         outlineColor: selectedColor === color.color ? color.color : 'transparent'
-                                          
-                                         }" 
-                                         class="hover:scale-120 duration-400 size-10 rounded-full cursor-pointer">
-     
-                             </div>
-                             
-                         </div>
-                     </div>
-     
-                 <PopoverArrow class="fill-gray-800 w-5 h-3"/>
-     
+                        </div>
+                </div>
+
+                </div>
+
             
-     
-             </PopoverContent>
-     
-         </PopoverPortal>
-     
-       </PopoverRoot>
-    </div>
+
+       </div>
+
+
+
+    
 </template>
 
 <script setup>
+
+
+
+const toggleThemeButtonStatus = ref(false)
+
+
+
+function toggleThemeButton () {
+    
+    toggleThemeButtonStatus.value = !toggleThemeButtonStatus.value
+    toggleBack()
+    changeTheme()
+}
+
+function toggleBack (){
+    setTimeout(() => {
+        toggleThemeButtonStatus.value = false
+    }, 400);
+}
+
+
+
+
+const themeIndex = ref(0)
 
 const selectedColor = ref('red')
 
@@ -69,18 +71,29 @@ onMounted(() => {
 })
 
 const changeTheme = (color) => {
-    selectedColor.value = color
+    themeIndex.value++
+
+    if(themeIndex.value > colors.value.length - 1){
+
+        themeIndex.value = 0
+    }
+
+    console.log(themeIndex.value);
+    selectedColor.value = colors.value[themeIndex.value].color
+    console.log(colors.value[themeIndex.value].name)
+    console.log(selectedColor.value);
+    
 
     document.documentElement.style.setProperty(
         '--app-primary',
-        color
+        selectedColor.value
     )
 }
 
 const colors = ref([
+    { name: 'Green', color: '#22C55E' },
     { name: 'Amber', color: '#FFB400' },
     { name: 'Blue', color: '#5394fc' },
-    { name: 'Green', color: '#22C55E' },
 ])
 
 watch(
