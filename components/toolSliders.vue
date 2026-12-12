@@ -106,7 +106,6 @@ import postmanImg from '~/assets/images/tools&techs-image/postman.png'
 import figmaImg from '~/assets/images/tools&techs-image/figma.png'
 import bashscriptImg from '~/assets/images/tools&techs-image/bashscript.png'
 import ffmpegImg from '~/assets/images/tools&techs-image/ffmpeg.png'
-import TechSliders from './techSliders.vue'
 import ToolsTechs from './about/tools&techs.vue'
 
 
@@ -117,7 +116,7 @@ const tools = [
     percent: 90,
     techName: 'Git',
     boxShadow: 'hover:shadow-orange-500/50',
-    boxBorder: 'border-orange-700 md:border-white/10 md:hover:border-orange-700',
+    boxBorder: 'border-orange-700/50 md:border-white/10 md:hover:border-orange-700',
     boxGradiant: 'bg-gradient-to-br from-orange-500/10 to-transparent'
   },
   {
@@ -125,7 +124,7 @@ const tools = [
     percent: 85,
     techName: 'GitHub',
     boxShadow: 'hover:shadow-blue-500/50',
-    boxBorder: 'border-blue-600 md:border-white/10 md:hover:border-blue-600',
+    boxBorder: 'border-blue-600/50 md:border-white/10 md:hover:border-blue-600',
     boxGradiant: 'bg-gradient-to-br from-blue-600/10 to-transparent'
   },
   {
@@ -141,7 +140,7 @@ const tools = [
     percent: 80,
     techName: 'Ubuntu',
     boxShadow: 'hover:shadow-orange-500/50',
-    boxBorder: 'border-orange-400 md:border-white/10 md:hover:border-orange-400',
+    boxBorder: 'border-orange-400/50 md:border-white/10 md:hover:border-orange-400',
     boxGradiant: 'bg-gradient-to-br from-orange-300/10 to-transparent'
   },
   {
@@ -149,7 +148,7 @@ const tools = [
     percent: 100,
     techName: 'VS Code',
     boxShadow: 'hover:shadow-blue-500/50',
-    boxBorder: 'border-blue-500 md:border-white/10 md:hover:border-blue-500',
+    boxBorder: 'border-blue-500/50 md:border-white/10 md:hover:border-blue-500',
     boxGradiant: 'bg-gradient-to-br from-blue-500/10 to-transparent'
   },
   {
@@ -157,7 +156,7 @@ const tools = [
     percent: 60,
     techName: 'Postman',
     boxShadow: 'hover:shadow-orange-500/50',
-    boxBorder: 'border-orange-400 md:border-white/10 md:hover:border-orange-400',
+    boxBorder: 'border-orange-400/50 md:border-white/10 md:hover:border-orange-400',
     boxGradiant: 'bg-gradient-to-br from-orange-500/10 to-transparent'
   },
   {
@@ -165,7 +164,7 @@ const tools = [
     percent: 80,
     techName: 'Figma',
     boxShadow: 'hover:shadow-green-500/50',
-    boxBorder: 'border-green-400 md:border-white/10 md:hover:border-green-400',
+    boxBorder: 'border-green-400/50 md:border-white/10 md:hover:border-green-400',
     boxGradiant: 'bg-gradient-to-br from-green-500/10 to-transparent'
   },
   {
@@ -173,7 +172,7 @@ const tools = [
     percent: 80,
     techName: 'Bash Script',
     boxShadow: 'hover:shadow-purple-500/50',
-    boxBorder: 'border-purple-400 md:border-white/10 md:hover:border-purple-400',
+    boxBorder: 'border-purple-400/50 md:border-white/10 md:hover:border-purple-400',
     boxGradiant: 'bg-gradient-to-br from-purple-500/10 to-transparent'
   },
   {
@@ -181,7 +180,7 @@ const tools = [
     percent: 88,
     techName: 'FFmpeg',
     boxShadow: 'hover:shadow-green-500/50',
-    boxBorder: 'border-green-500 md:border-white/10 md:hover:border-green-500',
+    boxBorder: 'border-green-500/50 md:border-white/10 md:hover:border-green-500',
     boxGradiant: 'bg-gradient-to-br from-green-500/10 to-transparent'
   }
 ]

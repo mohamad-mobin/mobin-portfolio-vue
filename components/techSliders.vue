@@ -110,7 +110,7 @@ const techs = [
     percent: 100,
     techName: 'HTML',
     boxShadow: 'hover:shadow-orange-500/50',
-    boxBorder: 'border-orange-700 md:border-white/10 md:hover:border-orange-700',
+    boxBorder: 'border-orange-700/50 md:border-white/10 md:hover:border-orange-700',
     boxGradiant: 'bg-gradient-to-br from-orange-500/10 to-transparent'
   },
   {
@@ -118,7 +118,7 @@ const techs = [
     percent: 100,
     techName: 'CSS',
     boxShadow: 'hover:shadow-blue-500/50',
-    boxBorder: 'border-blue-600 md:border-white/10 md:hover:border-blue-600',
+    boxBorder: 'border-blue-600/50 md:border-white/10 md:hover:border-blue-600',
     boxGradiant: 'bg-gradient-to-br from-blue-600/10 to-transparent'
   },
   {
@@ -126,7 +126,7 @@ const techs = [
     percent: 100,
     techName: 'Tailwind',
     boxShadow: 'hover:shadow-sky-500/50',
-    boxBorder: 'border-sky-500 md:border-white/10 md:hover:border-sky-500',
+    boxBorder: 'border-sky-500/50 md:border-white/10 md:hover:border-sky-500',
     boxGradiant: 'bg-gradient-to-br from-sky-500/10 to-transparent'
   },
   {
@@ -134,7 +134,7 @@ const techs = [
     percent: 95,
     techName: 'JavaScript',
     boxShadow: 'hover:shadow-yellow-500/50',
-    boxBorder: 'border-yellow-500 md:border-white/10 md:hover:border-yellow-500',
+    boxBorder: 'border-yellow-500/50 md:border-white/10 md:hover:border-yellow-500',
     boxGradiant: 'bg-gradient-to-br from-yellow-500/10 to-transparent'
   },
   {
@@ -142,7 +142,7 @@ const techs = [
     percent: 90,
     techName: 'Vue',
     boxShadow: 'hover:shadow-teal-500/50',
-    boxBorder: 'border-teal-500 md:border-white/10 md:hover:border-teal-500',
+    boxBorder: 'border-teal-500/50 md:border-white/10 md:hover:border-teal-500',
     boxGradiant: 'bg-gradient-to-br from-teal-500/10 to-transparent'
   },
   {
@@ -150,7 +150,7 @@ const techs = [
     percent: 65,
     techName: 'Vuetify',
     boxShadow: 'hover:shadow-sky-500/50',
-    boxBorder: 'border-sky-500 md:border-white/10 md:hover:border-sky-500',
+    boxBorder: 'border-sky-500/50 md:border-white/10 md:hover:border-sky-500',
     boxGradiant: 'bg-gradient-to-br from-sky-500/10 to-transparent'
   },
   {
@@ -158,7 +158,7 @@ const techs = [
     percent: 90,
     techName: 'Nuxt',
     boxShadow: 'hover:shadow-teal-500/50',
-    boxBorder: 'border-teal-500 md:border-white/10 md:hover:border-teal-500',
+    boxBorder: 'border-teal-500/50 md:border-white/10 md:hover:border-teal-500',
     boxGradiant: 'bg-gradient-to-br from-teal-500/10 to-transparent'
   },
   {
@@ -166,7 +166,7 @@ const techs = [
     percent: 85,
     techName: 'TypeScript',
     boxShadow: 'hover:shadow-blue-500/50',
-    boxBorder: 'border-blue-600 md:border-white/10 md:hover:border-blue-600',
+    boxBorder: 'border-blue-600/50 md:border-white/10 md:hover:border-blue-600',
     boxGradiant: 'bg-gradient-to-br from-blue-600/10 to-transparent'
   }
 ]
